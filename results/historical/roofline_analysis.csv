@@ -1,0 +1,21 @@
+M,R,projection,backend,median_ms,active_experts,N,K,theoretical_min_bytes,theoretical_effective_GBps,theoretical_effective_TOPS,note
+1,8,W13_gate_up,official_MCTLASS,0.03939839998881022,8,1024,2048,16828420,427.13460457225517,0.8516699157714526,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+1,8,W13_gate_up,custom_E7_sdot4,0.027195733785629273,8,1024,2048,16844804,619.391413843781,1.2338123422038636,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+1,8,Down,custom_E7_sdot4,0.0226474662621816,8,2048,512,8523808,376.3691664808297,0.7407988075035054,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+1,8,Down,official_MCTLASS,0.054109867413838705,8,2048,512,8491040,156.92221041791723,0.3100583461364977,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+8,64,W13_gate_up,official_MCTLASS,0.0680789311726888,36,1024,2048,75792416,1113.3020847190623,3.9430033841026004,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+8,64,W13_gate_up,custom_E7_sdot4,0.07991466522216797,36,1024,2048,75923488,950.0570112998378,3.3590262219547804,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+8,64,Down,custom_E7_sdot4,0.0828757365544637,36,2048,512,38600960,465.7691334620294,1.6195057031172895,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+8,64,Down,official_MCTLASS,0.0553984006245931,36,2048,512,38338816,692.056369276845,2.422772615937517,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+32,256,W13_gate_up,official_MCTLASS,0.10067199468612671,69,1024,2048,145576064,1446.0433058257597,10.665745000361742,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+32,256,W13_gate_up,custom_E7_sdot4,0.12889599800109863,69,1024,2048,146100352,1133.4746948369545,8.330296057685578,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+32,256,W13_gate_up,custom_E7_MMA_cfg0,0.3205888032913208,69,1024,2048,146100352,455.72506120008757,3.3492804894507966,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+32,256,Down,official_MCTLASS,0.05911039710044861,69,2048,512,74097664,1253.5470515294112,9.082512355443566,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+32,256,Down,custom_E7_sdot4,0.28302080631256105,69,2048,512,75146240,265.51489616282976,1.8969308970418708,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+32,256,Down,custom_E7_MMA_cfg0,0.17902079820632935,69,2048,512,75146240,419.7626239683651,2.9989303889776684,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+128,1024,W13_gate_up,official_MCTLASS,0.16312320232391359,107,1024,2048,227193344,1392.7714804719344,26.32959158974508,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+128,1024,W13_gate_up,custom_E7_sdot4,0.25909759998321535,107,1024,2048,229290496,884.9580081592948,16.57663867314183,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+128,1024,W13_gate_up,custom_E7_MMA_cfg0,0.5774335861206055,107,1024,2048,229290496,397.08548569273785,7.438028197935361,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+128,1024,Down,official_MCTLASS,0.09794560074806213,107,2048,512,117796864,1202.6764152787193,21.925269043209052,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+128,1024,Down,custom_E7_sdot4,1.0753791809082032,107,2048,512,121991168,113.44014294285789,1.9969548287017789,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth
+128,1024,Down,custom_E7_MMA_cfg0,0.3224064111709595,107,2048,512,121991168,378.376991812712,6.660796974230371,theoretical minimal traffic assuming each active expert read once; not measured HBM bandwidth

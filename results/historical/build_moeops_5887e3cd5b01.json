@@ -1,0 +1,21 @@
+{
+  "name": "moeops",
+  "source": "/data/experiments/issue89_c550_moe_engineering/kernels/moe_ops.cu",
+  "hash": "5887e3cd5b01",
+  "command": [
+    "/opt/maca/mxgpu_llvm/bin/mxcc",
+    "-x",
+    "maca",
+    "-O3",
+    "-std=c++17",
+    "-shared",
+    "-fPIC",
+    "-I/opt/maca/include",
+    "/data/experiments/issue89_c550_moe_engineering/kernels/moe_ops.cu",
+    "-o",
+    "/data/experiments/issue89_c550_moe_engineering/build/libexp6_moeops_5887e3cd5b01.so.62230.tmp"
+  ],
+  "returncode": 0,
+  "elapsed_sec": 1.5674495697021484,
+  "so": "/data/experiments/issue89_c550_moe_engineering/build/libexp6_moeops_5887e3cd5b01.so"
+}

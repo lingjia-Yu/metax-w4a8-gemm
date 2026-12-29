@@ -1,0 +1,21 @@
+{
+  "name": "grouping",
+  "source": "/data/experiments/issue89_c550_moe_engineering/kernels/grouping.cu",
+  "hash": "1e08e225048e",
+  "command": [
+    "/opt/maca/mxgpu_llvm/bin/mxcc",
+    "-x",
+    "maca",
+    "-O3",
+    "-std=c++17",
+    "-shared",
+    "-fPIC",
+    "-I/opt/maca/include",
+    "/data/experiments/issue89_c550_moe_engineering/kernels/grouping.cu",
+    "-o",
+    "/data/experiments/issue89_c550_moe_engineering/build/libexp6_grouping_1e08e225048e.so.64435.tmp"
+  ],
+  "returncode": 0,
+  "elapsed_sec": 1.9888551235198975,
+  "so": "/data/experiments/issue89_c550_moe_engineering/build/libexp6_grouping_1e08e225048e.so"
+}

@@ -1,0 +1,22 @@
+# MetaX C550 / MACA 3.10.3.5 runtime dependencies
+#
+# This project deliberately avoids pinned PyPI CUDA wheels. The validated
+# runtime is assembled from authorized MetaX/Kernvane wheels and the MACA
+# SDK, and must not be replaced by generic `pip install torch`.
+#
+# Validated environment (see docs/background.md, results/historical/e9a_environment.json):
+#   Python    3.12.x
+#   MACA SDK  3.10.3.5  (e.g. MACA_PATH=/data/opt/maca-3.10.3)
+#   mxcc      1.0.0 (a4e493749b)
+#   torch     2.13.0+metax3.10.3.3
+#   vllm      0.33.0+empty.kernvane.g1c9191ce1e21
+#   vllm_metax 0.33.0+kernvane.g1c9191ce1e21.precompiled
+#   mctlassex 0.1.1+metax3.10.3.3torch2.13
+#
+# CPU reference implementation and tests require only the Python standard
+# library (no third-party packages).
+#
+# Optional convenience packages for analysis only (install from your own
+# approved mirror if needed):
+#   numpy>=1.24
+#   matplotlib>=3.7

@@ -1,0 +1,6 @@
+format,layer0_three_proj_bytes_on_disk,bytes_per_element_approx,note
+w8a8,808457935,100.3914,actual .pt file sizes including container overhead; full layer0 gate/up/down
+mixed_g32,427835982,53.1271,actual .pt file sizes including container overhead; full layer0 gate/up/down
+fixed_int4_g32,427836117,53.1271,actual .pt file sizes including container overhead; full layer0 gate/up/down
+mixed_g16,453001806,56.2521,actual .pt file sizes including container overhead; full layer0 gate/up/down
+BF16_theory,1610612736,2.0,theoretical raw weights only; no scales/metadata

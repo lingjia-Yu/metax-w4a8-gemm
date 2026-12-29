@@ -1,0 +1,105 @@
+{
+  "note": "Research dispatch policy derived from actual ablation; NOT integrated into production; official fallback retained; full official wrapper comparison pending",
+  "official_fallback": "always retain official MCTLASS; required for safe fallback/large-M",
+  "measured_custom_best_ms": {
+    "M1_W13_gate_up": {
+      "M": 1,
+      "R": 8,
+      "projection": "W13_gate_up",
+      "variant": "custom_E7_sdot4_mt1",
+      "median_ms": 0.027904000878334046,
+      "p95_ms": 0.02818560004234314,
+      "std_ms": 0.0004092667112236491,
+      "cv_percent": 1.4709689394731273,
+      "relative_to_v0_max_abs": 0.0
+    },
+    "M1_Down": {
+      "M": 1,
+      "R": 8,
+      "projection": "Down",
+      "variant": "custom_E7_sdot4_mt1",
+      "median_ms": 0.023347200453281404,
+      "p95_ms": 0.02336000055074692,
+      "std_ms": 0.00037325434839074665,
+      "cv_percent": 1.6131566766598875,
+      "relative_to_v0_max_abs": 0.0
+    },
+    "M8_W13_gate_up": {
+      "M": 8,
+      "R": 64,
+      "projection": "W13_gate_up",
+      "variant": "custom_E7_sdot4_mt2",
+      "median_ms": 0.07971839904785157,
+      "p95_ms": 0.0800000011920929,
+      "std_ms": 0.0005005661625893785,
+      "cv_percent": 0.6289952517917453,
+      "relative_to_v0_max_abs": 0.0
+    },
+    "M8_Down": {
+      "M": 8,
+      "R": 64,
+      "projection": "Down",
+      "variant": "custom_E7_sdot4_mt4",
+      "median_ms": 0.08727040290832519,
+      "p95_ms": 0.08802559971809387,
+      "std_ms": 0.0004683805017783387,
+      "cv_percent": 0.5353654138770586,
+      "relative_to_v0_max_abs": 0.0
+    },
+    "M32_W13_gate_up": {
+      "M": 32,
+      "R": 256,
+      "projection": "W13_gate_up",
+      "variant": "custom_E7_sdot4_mt4",
+      "median_ms": 0.22382080554962158,
+      "p95_ms": 0.22407679557800292,
+      "std_ms": 0.00043318246573413333,
+      "cv_percent": 0.19363583150151023,
+      "relative_to_v0_max_abs": 0.0
+    },
+    "M32_Down": {
+      "M": 32,
+      "R": 256,
+      "projection": "Down",
+      "variant": "custom_E7_MMA_cfg0_BM16",
+      "median_ms": 0.17966079711914062,
+      "p95_ms": 0.18017280101776123,
+      "std_ms": 0.0006988992347212702,
+      "cv_percent": 0.38926926799130573,
+      "relative_to_v0_max_abs": 4.76837158203125e-07
+    },
+    "M128_W13_gate_up": {
+      "M": 128,
+      "R": 1024,
+      "projection": "W13_gate_up",
+      "variant": "custom_E7_MMA_cfg2_BM32",
+      "median_ms": 0.41612801551818845,
+      "p95_ms": 0.416153621673584,
+      "std_ms": 0.0001557287255601447,
+      "cv_percent": 0.03743018184161434,
+      "relative_to_v0_max_abs": 4.76837158203125e-07
+    },
+    "M128_Down": {
+      "M": 128,
+      "R": 1024,
+      "projection": "Down",
+      "variant": "custom_E7_MMA_cfg2_BM32",
+      "median_ms": 0.32133119106292723,
+      "p95_ms": 0.3218688011169434,
+      "std_ms": 0.0004276107706503492,
+      "cv_percent": 0.1330429793655243,
+      "relative_to_v0_max_abs": 4.76837158203125e-07
+    }
+  },
+  "observed_rule": {
+    "M<=1": "custom sdot4 can beat official on single W13/Down; test in real wrapper before use",
+    "M>=8": "official MCTLASS beats custom E7 single-op W13/Down; use official fallback",
+    "M>=128": "official single-op clearly faster; custom full pipeline slower than official torch-glue on Layer0 M128",
+    "Mixed": "not faster in current E7 layout; do not dispatch"
+  },
+  "unresolved": [
+    "official complete fused MoE wrapper not benchmarked",
+    "full model graph not tested",
+    "public checkpoint conversion not verified"
+  ]
+}

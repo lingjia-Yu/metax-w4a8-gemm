@@ -1,0 +1,252 @@
+{
+  "project": "Kernvane Issue #89 L2 W4A8 GEMM Kit",
+  "created_utc": "2026-12-29",
+  "provenance_note": "Kernels copied unmodified from completed server experiments; historical results frozen copies. No model weights, real activations, SDK binaries, or credentials included.",
+  "source_environment": {
+    "server_experiment_root": "/data/experiments",
+    "audit_dir": "issue89_l2_gemm_audit_20261229",
+    "kernels_from": [
+      "issue89_c550_moe_engineering",
+      "issue89_c550_cooptimization",
+      "issue89_c550_scale_mma"
+    ]
+  },
+  "kernels": [
+    {
+      "kit_path": "kernels/common/grouped_moe.cu",
+      "original_server_path": "/data/experiments/issue89_c550_moe_engineering/kernels/grouped_moe.cu",
+      "sha256": "bfeb9a834d3308e2c7873ad3d30b49b42516ca3b984fb3bcd90e9568af4c2408",
+      "sha256_matches_extracted_copy": "yes"
+    },
+    {
+      "kit_path": "kernels/common/w13.cu",
+      "original_server_path": "/data/experiments/issue89_c550_moe_engineering/kernels/w13.cu",
+      "sha256": "a1fa6abb0caf7fbe6fec6744fa2766ab70a2573da79b0d21c138ecd7ce487852",
+      "sha256_matches_extracted_copy": "yes"
+    },
+    {
+      "kit_path": "kernels/common/grouping.cu",
+      "original_server_path": "/data/experiments/issue89_c550_moe_engineering/kernels/grouping.cu",
+      "sha256": "fd9c364fcdb0276c855a51be1ff51a2ecfa9e0aa9b71a610970eec818e6983aa",
+      "sha256_matches_extracted_copy": "yes"
+    },
+    {
+      "kit_path": "kernels/common/moe_ops.cu",
+      "original_server_path": "/data/experiments/issue89_c550_moe_engineering/kernels/moe_ops.cu",
+      "sha256": "8a8a6d64dda88c9e83c629eed2a97b329a992eff69e4e34f0eb82649537bfc01",
+      "sha256_matches_extracted_copy": "yes"
+    },
+    {
+      "kit_path": "kernels/common/legacy/common/mixed_encoding.cuh",
+      "original_server_path": "/data/experiments/issue89_c550_moe_engineering/kernels/legacy/common/mixed_encoding.cuh",
+      "sha256": "0cae49ab243c4f42b3ae805abd815400861c823bffde66eaef39fad7ffab5d23",
+      "sha256_matches_extracted_copy": "yes"
+    },
+    {
+      "kit_path": "kernels/common/mixed_encoding.cuh",
+      "original_server_path": "/data/experiments/issue89_c550_cooptimization/src/common/mixed_encoding.cuh",
+      "sha256": "0cae49ab243c4f42b3ae805abd815400861c823bffde66eaef39fad7ffab5d23",
+      "sha256_matches_extracted_copy": "yes"
+    },
+    {
+      "kit_path": "kernels/historical/mma_v2.cu",
+      "original_server_path": "/data/experiments/issue89_c550_scale_mma/kernels/mma_v2.cu",
+      "sha256": "2332199e8d229164bddadadfca8c5564059123f42577e898a96b5c80ac636d93",
+      "sha256_matches_extracted_copy": "yes"
+    },
+    {
+      "kit_path": "kernels/historical/scale_opt.cu",
+      "original_server_path": "/data/experiments/issue89_c550_scale_mma/kernels/scale_opt.cu",
+      "sha256": "82fe531054e47aa1d992b33a84f14ce5ef2abad3cb6ae6c9fe471fafc4c009fe",
+      "sha256_matches_extracted_copy": "yes"
+    },
+    {
+      "kit_path": "kernels/historical/small_m_opt.cu",
+      "original_server_path": "/data/experiments/issue89_c550_scale_mma/kernels/small_m_opt.cu",
+      "sha256": "b4ddb0c91b899d166fa4d28f13598e09dc5d22e98da451f7f7df514e2850d376",
+      "sha256_matches_extracted_copy": "yes"
+    },
+    {
+      "kit_path": "kernels/historical/c3_opt.cu",
+      "original_server_path": "/data/experiments/issue89_c550_scale_mma/kernels/c3_opt.cu",
+      "sha256": "31c481ce3dc292eaccf9f89e3988f3d940e76cc9dbe92195af03d3d9089518bd",
+      "sha256_matches_extracted_copy": "yes"
+    },
+    {
+      "kit_path": "kernels/historical/decode_opt.cu",
+      "original_server_path": "/data/experiments/issue89_c550_cooptimization/src/decode/decode_opt.cu",
+      "sha256": "9176e9485108640acdb9ab3749869ad2046eba89bca0d6ce0e3815605be67aca",
+      "sha256_matches_extracted_copy": "yes"
+    },
+    {
+      "kit_path": "kernels/historical/layout_opt.cu",
+      "original_server_path": "/data/experiments/issue89_c550_cooptimization/src/decode/layout_opt.cu",
+      "sha256": "10f672c565f69119e5448bcaf5921ea804dd0689661e9eee1c61f5c6d10a8107",
+      "sha256_matches_extracted_copy": "yes"
+    },
+    {
+      "kit_path": "kernels/historical/fused_predec.cu",
+      "original_server_path": "/data/experiments/issue89_c550_cooptimization/src/dot/fused_predec.cu",
+      "sha256": "774f58205e0f1ad1f4d17ba3a9f2289333b2cb56e32dcc1cc3f8f26b933aac9b",
+      "sha256_matches_extracted_copy": "yes"
+    },
+    {
+      "kit_path": "kernels/historical/mma_proto.cu",
+      "original_server_path": "/data/experiments/issue89_c550_cooptimization/src/dot/mma_proto.cu",
+      "sha256": "d09c31a43c49c5197a2b4a742f3cc104d519d675b02fc566f5e944e65b339f1c",
+      "sha256_matches_extracted_copy": "yes"
+    }
+  ],
+  "historical_results": [
+    {
+      "kit_path": "results/historical/L2_baseline_audit.md",
+      "sha256": "afa099191c8531d2d481765ca40fe7f73810b6b35766a45297ba1e51a337806d",
+      "bytes": 30478
+    },
+    {
+      "kit_path": "results/historical/L2_bottleneck_analysis.md",
+      "sha256": "1c247468f5d1fe37f5227ded1babdaafdc5b2029850394ecad836edce2da3a4c",
+      "bytes": 16066
+    },
+    {
+      "kit_path": "results/historical/L2_existing_benchmarks.csv",
+      "sha256": "8b47024e0a48a5b897c4e854f411c77deb27d28694df7ba0e09c56c1a844a0b0",
+      "bytes": 94365
+    },
+    {
+      "kit_path": "results/historical/L2_experiment_plan.md",
+      "sha256": "e9b6edbc07f6d61611050f3c577bf6f4a33efefa3d21162383a98e052ebc01d2",
+      "bytes": 12204
+    },
+    {
+      "kit_path": "results/historical/L2_inventory.md",
+      "sha256": "955d6ae2740a0043ae58ab34ae163c71e9a5f405703d420b0a110abfad23ccd5",
+      "bytes": 11887
+    },
+    {
+      "kit_path": "results/historical/L2_optimization_history.md",
+      "sha256": "d823c2c6b8a3958f7a210efb7521dbbc567013549d0f4be8d57a81443f12600a",
+      "bytes": 23620
+    },
+    {
+      "kit_path": "results/historical/aggregate_accuracy_summary.csv",
+      "sha256": "e8bf50686f09485764fae644744d857fa580a04519f9cd6039890e21d52bc7d3",
+      "bytes": 1211
+    },
+    {
+      "kit_path": "results/historical/build_grouped_087e3c847b7a.json",
+      "sha256": "d5c78c163734d9a8189108ef1838de8d59712677e54ddfcc51c18ac8d5ffd018",
+      "bytes": 636
+    },
+    {
+      "kit_path": "results/historical/build_grouping_1e08e225048e.json",
+      "sha256": "87d5620b1d737c4f7e744723ca28b1ee37cd03e9077e43c0d6ab55cffdb26fb9",
+      "bytes": 634
+    },
+    {
+      "kit_path": "results/historical/build_moeops_5887e3cd5b01.json",
+      "sha256": "8d765d551de81d3b277bf21048f81f46e500489e6ab905e297b05e47015f535f",
+      "bytes": 626
+    },
+    {
+      "kit_path": "results/historical/build_w13_c2643750b6fa.json",
+      "sha256": "f55d7735b92acb224309b58d3964cffdb0bf0d436807ce3cba3015499f78c4ce",
+      "bytes": 608
+    },
+    {
+      "kit_path": "results/historical/correctness_summary.csv",
+      "sha256": "da6beb64b2c3aea607c7687277f76e39fabf54e13d6715e5a7b7fb603da5716e",
+      "bytes": 700
+    },
+    {
+      "kit_path": "results/historical/dispatch_policy.json",
+      "sha256": "5e1c83d0ef97b5d01427a414dfdac63f405235d571e15ed3e281eb5787b1beb9",
+      "bytes": 3504
+    },
+    {
+      "kit_path": "results/historical/e9a_core_mma_raw.csv",
+      "sha256": "4d0aded2c56edcee6698e6b62d43a5bc7c5025e3c2d790003be7116f373c158e",
+      "bytes": 4825
+    },
+    {
+      "kit_path": "results/historical/e9a_core_mma_summary.json",
+      "sha256": "999d5c954b77826cb9eab006ed8c197007e94d1e352104930d4a09ff7fc4beac",
+      "bytes": 11839
+    },
+    {
+      "kit_path": "results/historical/e9a_core_raw.csv",
+      "sha256": "419306faa5814f4c2350f05bae31cc528cb966417e2ad6c40334fb3980c336fd",
+      "bytes": 3250
+    },
+    {
+      "kit_path": "results/historical/e9a_core_summary.json",
+      "sha256": "26f5fb40febb4dcee160dda74ff2296b71b40eecb211aec68d6b4cdbf98f8b1f",
+      "bytes": 8157
+    },
+    {
+      "kit_path": "results/historical/e9a_environment.json",
+      "sha256": "ebfcf0594b8fad7954131f0b279dc3723ccfd433fe2fc24eddac67828f5de144",
+      "bytes": 5437
+    },
+    {
+      "kit_path": "results/historical/e9a_layer0_perf.csv",
+      "sha256": "cc52fca909b7312689a34ca6c2d4b6242e651e4ed81d23b1ac54ffb44b070407",
+      "bytes": 5491
+    },
+    {
+      "kit_path": "results/historical/e9a_smoke_core_raw.csv",
+      "sha256": "742151f6f030f507daf05801cd2405c361bfb32a22a8943b4bf14e7d91506a87",
+      "bytes": 2929
+    },
+    {
+      "kit_path": "results/historical/expert_load_analysis.csv",
+      "sha256": "ae49aa0e34a18009927f93fc8fae1fe03dd46db7907f1cda1db9b2500aab9f86",
+      "bytes": 2586
+    },
+    {
+      "kit_path": "results/historical/layer_accuracy_summary.csv",
+      "sha256": "c6804802978e9cd1e9cb68da03bc9c7fdd2a9bcfaedf196ef02f842b1575b802",
+      "bytes": 17070
+    },
+    {
+      "kit_path": "results/historical/mixed_pareto.csv",
+      "sha256": "47cd0571160b18da5021d7820f0b1bbb174d63c7c57213f683806cfdf2059037",
+      "bytes": 690
+    },
+    {
+      "kit_path": "results/historical/mixed_storage_breakdown.csv",
+      "sha256": "326e49b2d80c00dc5f6725ddb7b1f567b2012187a3e96a034472211d961487ab",
+      "bytes": 572
+    },
+    {
+      "kit_path": "results/historical/mixed_storage_inspect.json",
+      "sha256": "f009e658954daa41e1ed149ea8dc89545cac1159295ceb40d1d25a95f0e1aac0",
+      "bytes": 7654
+    },
+    {
+      "kit_path": "results/historical/numerical_error.csv",
+      "sha256": "4593c8eacfa825706801ff1b762d083b3dd4af4f08b2c4790c06d92bc6973fe4",
+      "bytes": 3718
+    },
+    {
+      "kit_path": "results/historical/optimization_ablation.csv",
+      "sha256": "219c5a79097d1148796787383f774989d35472e3470f8e705cf9b33accd1758b",
+      "bytes": 6210
+    },
+    {
+      "kit_path": "results/historical/optimization_summary.json",
+      "sha256": "9085a883bbfb8a7af4c3e6ba387e81ea9e217b0f374027f271f065b8e6165cd9",
+      "bytes": 2804
+    },
+    {
+      "kit_path": "results/historical/roofline_analysis.csv",
+      "sha256": "d18ca861a42eb25a1ec8df44e7cbb97507e5594ba4643cb84465d3fccd7998d7",
+      "bytes": 4251
+    },
+    {
+      "kit_path": "results/historical/sdk3103_kernel_validation.md",
+      "sha256": "40640dee859a4bca896078817f8234596c686a8fd07d01774d73e937162afc81",
+      "bytes": 1553
+    }
+  ]
+}

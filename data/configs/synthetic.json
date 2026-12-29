@@ -1,0 +1,12 @@
+{
+  "mode": "synthetic",
+  "description": "Deterministic on-the-fly synthetic tensors for GEMM performance smoke. No model or dataset files are bundled.",
+  "seed": 20261229,
+  "experts": 256,
+  "projections": {
+    "w13": {"K": 2048, "N_gate": 512, "N_up": 512, "N_logical": 1024, "topk": 8, "a_div": 8},
+    "down": {"K": 512, "N": 2048, "topk": 1, "a_div": 1}
+  },
+  "ms": [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024],
+  "note": "Performance smoke only. Synthetic random packed weights are valid encodings but do not represent real model accuracy."
+}

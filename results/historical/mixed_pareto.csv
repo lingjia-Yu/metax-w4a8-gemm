@@ -1,0 +1,5 @@
+format,accuracy_rel_l2_vs_BF16_percent_source_E7,latency_M1_ms,latency_M8_ms,latency_M32_ms,latency_M128_ms,storage_actual_bytes,note
+W8A8,2.102,0.1667,0.3013,0.581,1.0635,808457935,accuracy from E7 historical 7-layer weighted routed; latency actual E9A Layer0 full pipeline; bf16 ref not new
+Mixed G32,5.946,0.2126,0.4593,1.0714,2.8931,0,accuracy from E7 historical 7-layer weighted routed; latency actual E9A Layer0 full pipeline; bf16 ref not new
+Fixed INT4 G32,8.884,0.1905,0.3571,0.825,2.1545,0,accuracy from E7 historical 7-layer weighted routed; latency actual E9A Layer0 full pipeline; bf16 ref not new
+Mixed G16,5.438,,,,,,accuracy E7 historical only; no E9A latency measured

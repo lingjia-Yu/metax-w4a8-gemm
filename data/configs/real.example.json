@@ -1,0 +1,39 @@
+{
+  "mode": "real",
+  "description": "Example configuration for external real data. Paths are relative to KIT_DATA_ROOT or absolute; no real weights or activations are bundled in this repository.",
+  "layer": 0,
+  "experts": 256,
+  "layout": "[E,N,K] contiguous per projection; W13 logical N=1024 is gate[0:512] + up[512:1024]",
+  "layer0_weights_dir": "issue89_c550_moe_engineering/results/weights/layer0_full",
+  "activation_store_dir": "issue89_activation_replay/data/activations",
+  "activation_store_src": "issue89_activation_replay/src",
+  "activation_split": "heldout",
+  "activation_stage": "prefill",
+  "weight_files": {
+    "gate_w8a8": "gate_w8a8.pt",
+    "up_w8a8": "up_w8a8.pt",
+    "down_w8a8": "down_w8a8.pt",
+    "gate_fixed_int4_g32": "gate_fixed_int4_g32.pt",
+    "up_fixed_int4_g32": "up_fixed_int4_g32.pt",
+    "down_fixed_int4_g32": "down_fixed_int4_g32.pt",
+    "gate_mixed_g32": "gate_mixed_g32.pt",
+    "up_mixed_g32": "up_mixed_g32.pt",
+    "down_mixed_g32": "down_mixed_g32.pt"
+  },
+  "expected_w8_shapes": {
+    "gate_codes": [256, 512, 2048],
+    "up_codes": [256, 512, 2048],
+    "down_codes": [256, 2048, 512]
+  },
+  "expected_w8_sha256": {
+    "gate_w8a8.pt": "bd370b45f5b4b5a85f152146443b781deba63b35f92344136b82031acaa4a5c2",
+    "up_w8a8.pt": "ec06378fe815d963f913b11f30a588a72ddcfa7f3a012768f47f32582dc75c8c",
+    "down_w8a8.pt": "67cec0d3d7c00c093096fdfc31e343ece3b754b4a507d788ecc743fd59310673"
+  },
+  "notes": [
+    "Set KIT_DATA_ROOT to the directory containing the paths above (for example /data/experiments on the MetaX server).",
+    "Real activation data is not redistributed; use your authorized local copy.",
+    "Old E_ALLOC=128 real-routing results are INVALID; this kit always uses E=256 guards.",
+    "Down input qd/sd is derived from a W13 W8A8 + SiLU*Up reference path unless a precomputed bundle is supplied."
+  ]
+}

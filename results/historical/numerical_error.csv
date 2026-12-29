@@ -1,0 +1,21 @@
+comparison,M,projection,rel_l2_percent,cosine,max_abs,finite,note
+official_MCTLASS_vs_custom_W8A8,1,W13,0.16493855809761346,0.9999986886978149,0.003878355026245117,True,same int8 codes/scales/activation; output dtype official bf16 vs custom fp32
+official_MCTLASS_vs_custom_W8A8,1,Down,0.1673756220850361,0.9999986290931702,0.0031322240829467773,True,same metadata/qd/sd
+official_MCTLASS_vs_custom_W8A8,8,W13,0.16670039370062503,0.9999986886978149,0.0077762603759765625,True,same int8 codes/scales/activation; output dtype official bf16 vs custom fp32
+official_MCTLASS_vs_custom_W8A8,8,Down,0.16544154776649145,0.9999986886978149,0.0031322240829467773,True,same metadata/qd/sd
+official_MCTLASS_vs_custom_W8A8,32,W13,0.1663289326079566,0.9999986290931702,0.0077762603759765625,True,same int8 codes/scales/activation; output dtype official bf16 vs custom fp32
+official_MCTLASS_vs_custom_W8A8,32,Down,0.16616836561619053,0.9999985098838806,0.003758668899536133,True,same metadata/qd/sd
+official_MCTLASS_vs_custom_W8A8,128,W13,0.16597043095452696,0.9999986290931702,0.007781505584716797,True,same int8 codes/scales/activation; output dtype official bf16 vs custom fp32
+official_MCTLASS_vs_custom_W8A8,128,Down,0.16592000929289186,0.9999986290931702,0.0039042234420776367,True,same metadata/qd/sd
+custom_E7_W8A8_full_pipeline_vs_official_MCTLASS_pipeline,1,full_moe,0.44502331890994007,0.9999901652336121,0.0010927468538284302,True,Layer0 real heldout prefill; official pipeline uses torch glue
+custom_E7_mixed_g32_full_pipeline_vs_official_MCTLASS_pipeline,1,full_moe,7.8296858214579625,0.997140109539032,0.0459749698638916,True,Layer0 real heldout prefill; official pipeline uses torch glue
+custom_E7_fixed_int4_g32_full_pipeline_vs_official_MCTLASS_pipeline,1,full_moe,8.131246833357972,0.9969947934150696,0.03789056837558746,True,Layer0 real heldout prefill; official pipeline uses torch glue
+custom_E7_W8A8_full_pipeline_vs_official_MCTLASS_pipeline,8,full_moe,0.5949949642865879,0.9999823570251465,0.0015218183398246765,True,Layer0 real heldout prefill; official pipeline uses torch glue
+custom_E7_mixed_g32_full_pipeline_vs_official_MCTLASS_pipeline,8,full_moe,7.641893778306912,0.9972962737083435,0.0459749698638916,True,Layer0 real heldout prefill; official pipeline uses torch glue
+custom_E7_fixed_int4_g32_full_pipeline_vs_official_MCTLASS_pipeline,8,full_moe,8.412797382279356,0.9967620372772217,0.03789056837558746,True,Layer0 real heldout prefill; official pipeline uses torch glue
+custom_E7_W8A8_full_pipeline_vs_official_MCTLASS_pipeline,32,full_moe,0.6642863333955441,0.9999778270721436,0.002267311094328761,True,Layer0 real heldout prefill; official pipeline uses torch glue
+custom_E7_mixed_g32_full_pipeline_vs_official_MCTLASS_pipeline,32,full_moe,7.887660037363379,0.9971916675567627,0.0459749698638916,True,Layer0 real heldout prefill; official pipeline uses torch glue
+custom_E7_fixed_int4_g32_full_pipeline_vs_official_MCTLASS_pipeline,32,full_moe,8.525836722746877,0.9967508316040039,0.03789056837558746,True,Layer0 real heldout prefill; official pipeline uses torch glue
+custom_E7_W8A8_full_pipeline_vs_official_MCTLASS_pipeline,128,full_moe,0.6462326373050755,0.9999791383743286,0.003908537328243256,True,Layer0 real heldout prefill; official pipeline uses torch glue
+custom_E7_mixed_g32_full_pipeline_vs_official_MCTLASS_pipeline,128,full_moe,7.7563955212807665,0.9973062872886658,0.046216368675231934,True,Layer0 real heldout prefill; official pipeline uses torch glue
+custom_E7_fixed_int4_g32_full_pipeline_vs_official_MCTLASS_pipeline,128,full_moe,8.382757550902724,0.9968672394752502,0.0509009063243866,True,Layer0 real heldout prefill; official pipeline uses torch glue

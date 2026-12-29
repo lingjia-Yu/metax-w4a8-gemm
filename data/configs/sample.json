@@ -1,0 +1,15 @@
+{
+  "mode": "sample",
+  "description": "Small deterministic fixture generated on CPU for reference and functional kernel correctness tests. Shapes are intentionally small and are NOT performance targets.",
+  "seed": 20261229,
+  "experts": 2,
+  "M": 4,
+  "K_w13": 64,
+  "K_down": 64,
+  "N_gate": 8,
+  "N_up": 8,
+  "N_down": 16,
+  "G": 32,
+  "topk": 2,
+  "output_file": "data/generated/sample_data.json"
+}

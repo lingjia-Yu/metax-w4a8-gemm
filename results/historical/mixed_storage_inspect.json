@@ -1,0 +1,445 @@
+{
+  "w8a8": {
+    "gate": {
+      "bytes": 268961717,
+      "keys": [
+        "codes",
+        "scale",
+        "layer",
+        "projection",
+        "E",
+        "N",
+        "K"
+      ],
+      "codes_shape": [
+        256,
+        512,
+        2048
+      ],
+      "codes_dtype": "torch.int8",
+      "scale_shape": [
+        256,
+        512
+      ],
+      "scale_dtype": "torch.float32",
+      "layer": 0,
+      "projection": "gate",
+      "E": 256,
+      "N": 512,
+      "K": 2048
+    },
+    "up": {
+      "bytes": 268961637,
+      "keys": [
+        "codes",
+        "scale",
+        "layer",
+        "projection",
+        "E",
+        "N",
+        "K"
+      ],
+      "codes_shape": [
+        256,
+        512,
+        2048
+      ],
+      "codes_dtype": "torch.int8",
+      "scale_shape": [
+        256,
+        512
+      ],
+      "scale_dtype": "torch.float32",
+      "layer": 0,
+      "projection": "up",
+      "E": 256,
+      "N": 512,
+      "K": 2048
+    },
+    "down": {
+      "bytes": 270534581,
+      "keys": [
+        "codes",
+        "scale",
+        "layer",
+        "projection",
+        "E",
+        "N",
+        "K"
+      ],
+      "codes_shape": [
+        256,
+        2048,
+        512
+      ],
+      "codes_dtype": "torch.int8",
+      "scale_shape": [
+        256,
+        2048
+      ],
+      "scale_dtype": "torch.float32",
+      "layer": 0,
+      "projection": "down",
+      "E": 256,
+      "N": 2048,
+      "K": 512
+    }
+  },
+  "mixed_g32": {
+    "gate": {
+      "bytes": 142612000,
+      "keys": [
+        "data",
+        "scales",
+        "amax",
+        "fp4_ratio",
+        "G",
+        "format",
+        "layer",
+        "projection",
+        "E",
+        "N",
+        "K"
+      ],
+      "data_shape": [
+        256,
+        512,
+        1024
+      ],
+      "data_dtype": "torch.uint8",
+      "scales_shape": [
+        256,
+        512,
+        64
+      ],
+      "scales_dtype": "torch.uint8",
+      "amax_shape": [
+        256
+      ],
+      "amax_dtype": "torch.float32",
+      "G": 32,
+      "format": "mixed_g32",
+      "layer": 0,
+      "projection": "gate",
+      "E": 256,
+      "N": 512,
+      "K": 2048
+    },
+    "up": {
+      "bytes": 142611982,
+      "keys": [
+        "data",
+        "scales",
+        "amax",
+        "fp4_ratio",
+        "G",
+        "format",
+        "layer",
+        "projection",
+        "E",
+        "N",
+        "K"
+      ],
+      "data_shape": [
+        256,
+        512,
+        1024
+      ],
+      "data_dtype": "torch.uint8",
+      "scales_shape": [
+        256,
+        512,
+        64
+      ],
+      "scales_dtype": "torch.uint8",
+      "amax_shape": [
+        256
+      ],
+      "amax_dtype": "torch.float32",
+      "G": 32,
+      "format": "mixed_g32",
+      "layer": 0,
+      "projection": "up",
+      "E": 256,
+      "N": 512,
+      "K": 2048
+    },
+    "down": {
+      "bytes": 142612000,
+      "keys": [
+        "data",
+        "scales",
+        "amax",
+        "fp4_ratio",
+        "G",
+        "format",
+        "layer",
+        "projection",
+        "E",
+        "N",
+        "K"
+      ],
+      "data_shape": [
+        256,
+        2048,
+        256
+      ],
+      "data_dtype": "torch.uint8",
+      "scales_shape": [
+        256,
+        2048,
+        16
+      ],
+      "scales_dtype": "torch.uint8",
+      "amax_shape": [
+        256
+      ],
+      "amax_dtype": "torch.float32",
+      "G": 32,
+      "format": "mixed_g32",
+      "layer": 0,
+      "projection": "down",
+      "E": 256,
+      "N": 2048,
+      "K": 512
+    }
+  },
+  "fixed_int4_g32": {
+    "gate": {
+      "bytes": 142612045,
+      "keys": [
+        "data",
+        "scales",
+        "amax",
+        "fp4_ratio",
+        "G",
+        "format",
+        "layer",
+        "projection",
+        "E",
+        "N",
+        "K"
+      ],
+      "data_shape": [
+        256,
+        512,
+        1024
+      ],
+      "data_dtype": "torch.uint8",
+      "scales_shape": [
+        256,
+        512,
+        64
+      ],
+      "scales_dtype": "torch.uint8",
+      "amax_shape": [
+        256
+      ],
+      "amax_dtype": "torch.float32",
+      "G": 32,
+      "format": "fixed_int4_g32",
+      "layer": 0,
+      "projection": "gate",
+      "E": 256,
+      "N": 512,
+      "K": 2048
+    },
+    "up": {
+      "bytes": 142612027,
+      "keys": [
+        "data",
+        "scales",
+        "amax",
+        "fp4_ratio",
+        "G",
+        "format",
+        "layer",
+        "projection",
+        "E",
+        "N",
+        "K"
+      ],
+      "data_shape": [
+        256,
+        512,
+        1024
+      ],
+      "data_dtype": "torch.uint8",
+      "scales_shape": [
+        256,
+        512,
+        64
+      ],
+      "scales_dtype": "torch.uint8",
+      "amax_shape": [
+        256
+      ],
+      "amax_dtype": "torch.float32",
+      "G": 32,
+      "format": "fixed_int4_g32",
+      "layer": 0,
+      "projection": "up",
+      "E": 256,
+      "N": 512,
+      "K": 2048
+    },
+    "down": {
+      "bytes": 142612045,
+      "keys": [
+        "data",
+        "scales",
+        "amax",
+        "fp4_ratio",
+        "G",
+        "format",
+        "layer",
+        "projection",
+        "E",
+        "N",
+        "K"
+      ],
+      "data_shape": [
+        256,
+        2048,
+        256
+      ],
+      "data_dtype": "torch.uint8",
+      "scales_shape": [
+        256,
+        2048,
+        16
+      ],
+      "scales_dtype": "torch.uint8",
+      "amax_shape": [
+        256
+      ],
+      "amax_dtype": "torch.float32",
+      "G": 32,
+      "format": "fixed_int4_g32",
+      "layer": 0,
+      "projection": "down",
+      "E": 256,
+      "N": 2048,
+      "K": 512
+    }
+  },
+  "mixed_g16": {
+    "gate": {
+      "bytes": 151000608,
+      "keys": [
+        "data",
+        "scales",
+        "amax",
+        "fp4_ratio",
+        "G",
+        "format",
+        "layer",
+        "projection",
+        "E",
+        "N",
+        "K"
+      ],
+      "data_shape": [
+        256,
+        512,
+        1024
+      ],
+      "data_dtype": "torch.uint8",
+      "scales_shape": [
+        256,
+        512,
+        128
+      ],
+      "scales_dtype": "torch.uint8",
+      "amax_shape": [
+        256
+      ],
+      "amax_dtype": "torch.float32",
+      "G": 16,
+      "format": "mixed_g16",
+      "layer": 0,
+      "projection": "gate",
+      "E": 256,
+      "N": 512,
+      "K": 2048
+    },
+    "up": {
+      "bytes": 151000590,
+      "keys": [
+        "data",
+        "scales",
+        "amax",
+        "fp4_ratio",
+        "G",
+        "format",
+        "layer",
+        "projection",
+        "E",
+        "N",
+        "K"
+      ],
+      "data_shape": [
+        256,
+        512,
+        1024
+      ],
+      "data_dtype": "torch.uint8",
+      "scales_shape": [
+        256,
+        512,
+        128
+      ],
+      "scales_dtype": "torch.uint8",
+      "amax_shape": [
+        256
+      ],
+      "amax_dtype": "torch.float32",
+      "G": 16,
+      "format": "mixed_g16",
+      "layer": 0,
+      "projection": "up",
+      "E": 256,
+      "N": 512,
+      "K": 2048
+    },
+    "down": {
+      "bytes": 151000608,
+      "keys": [
+        "data",
+        "scales",
+        "amax",
+        "fp4_ratio",
+        "G",
+        "format",
+        "layer",
+        "projection",
+        "E",
+        "N",
+        "K"
+      ],
+      "data_shape": [
+        256,
+        2048,
+        256
+      ],
+      "data_dtype": "torch.uint8",
+      "scales_shape": [
+        256,
+        2048,
+        32
+      ],
+      "scales_dtype": "torch.uint8",
+      "amax_shape": [
+        256
+      ],
+      "amax_dtype": "torch.float32",
+      "G": 16,
+      "format": "mixed_g16",
+      "layer": 0,
+      "projection": "down",
+      "E": 256,
+      "N": 2048,
+      "K": 512
+    }
+  }
+}

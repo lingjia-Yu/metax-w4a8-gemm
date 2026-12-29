@@ -1,0 +1,21 @@
+{
+  "name": "w13",
+  "source": "/data/experiments/issue89_c550_moe_engineering/kernels/w13.cu",
+  "hash": "c2643750b6fa",
+  "command": [
+    "/opt/maca/mxgpu_llvm/bin/mxcc",
+    "-x",
+    "maca",
+    "-O3",
+    "-std=c++17",
+    "-shared",
+    "-fPIC",
+    "-I/opt/maca/include",
+    "/data/experiments/issue89_c550_moe_engineering/kernels/w13.cu",
+    "-o",
+    "/data/experiments/issue89_c550_moe_engineering/build/libexp6_w13_c2643750b6fa.so.62623.tmp"
+  ],
+  "returncode": 0,
+  "elapsed_sec": 5.148247003555298,
+  "so": "/data/experiments/issue89_c550_moe_engineering/build/libexp6_w13_c2643750b6fa.so"
+}

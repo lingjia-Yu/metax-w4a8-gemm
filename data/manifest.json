@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "project": "Kernvane Issue #89 — L2 W4A8/W8A8 GEMM Kit",
+  "modes": {
+    "synthetic": {
+      "config": "data/configs/synthetic.json",
+      "generator": "benchmarks/backend.py (in-memory torch, fixed seed; no files required)",
+      "purpose": "performance smoke and M-sweep",
+      "bundled": true
+    },
+    "sample": {
+      "config": "data/configs/sample.json",
+      "generator": "data/generate_synthetic.py --config data/configs/sample.json",
+      "output": "data/generated/sample_data.json",
+      "purpose": "CPU reference and small GPU functional correctness",
+      "bundled": false,
+      "note": "Generated deterministically from fixed seed; not committed (data/generated/ is gitignored)."
+    },
+    "real": {
+      "config": "data/configs/real.example.json",
+      "bundled": false,
+      "purpose": "historical/real Layer0 evaluation",
+      "required_external_inputs": [
+        "Layer0 256-expert packed weights (W8A8, fixed INT4 G32, mixed G32)",
+        "Heldout prefill activation store with topk ids/weights"
+      ],
+      "model_weights_bundled": false,
+      "real_activations_bundled": false,
+      "historical_source_experiments": [
+        "/data/experiments/issue89_c550_moe_engineering/results/weights/layer0_full",
+        "/data/experiments/issue89_activation_replay/data/activations",
+        "/data/experiments/issue89_e9a_continued/results/e9a_environment.json"
+      ],
+      "w8_int8_sha256": {
+        "gate_w8a8.pt": "bd370b45f5b4b5a85f152146443b781deba63b35f92344136b82031acaa4a5c2",
+        "up_w8a8.pt": "ec06378fe815d963f913b11f30a588a72ddcfa7f3a012768f47f32582dc75c8c",
+        "down_w8a8.pt": "67cec0d3d7c00c093096fdfc31e343ece3b754b4a507d788ecc743fd59310673"
+      }
+    }
+  },
+  "target_shapes": {
+    "w13": {"K": 2048, "N_gate": 512, "N_up": 512, "N_logical": 1024, "topk": 8, "a_div": 8},
+    "down": {"K": 512, "N": 2048, "topk": 1, "a_div": 1},
+    "experts": 256,
+    "ms_benchmark": [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024]
+  },
+  "quantization_abi": {
+    "fixed_int4_g32": {"G": 32, "data_bytes_per_block": 16, "scale_bytes_per_block": 1, "scale": "E4M3FN, tag bit 0"},
+    "mixed_g32": {"G": 32, "data_bytes_per_block": 16, "scale_bytes_per_block": 1, "scale": "E4M3FN bits6:0, format tag bit7 (0 INT4, 1 E2M1)"},
+    "mixed_g16": {"G": 16, "kernel_supported": false, "note": "historical accuracy/packing only; no current grouped kernel"}
+  }
+}

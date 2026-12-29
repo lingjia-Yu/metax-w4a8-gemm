@@ -1,0 +1,95 @@
+{
+  "timestamp_utc": "2026-12-29T06:07:43Z",
+  "host": "865dfa30fe33",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.39",
+  "python": "3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:45:31) [GCC 13.3.0]",
+  "torch": "2.13.0+metax3.10.3.3",
+  "torch_cuda": "11.6",
+  "cuda_available": true,
+  "device": "MetaX C550",
+  "triton": "3.6.0",
+  "vllm": "0.33.0+empty.kernvane.g1c9191ce1e21",
+  "vllm_metax": "0.33.0+kernvane.g1c9191ce1e21.precompiled",
+  "mctlass_op_exists": false,
+  "moe_align_op_exists": true,
+  "mxcc": "/data/opt/maca-3.10.3/mxgpu_llvm/bin/mxcc\nmxcc version 1.0.0 (a4e493749b)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /data/opt/maca-3.10.3/mxgpu_llvm/bin",
+  "maca_env": {
+    "MACA_PATH": "/data/opt/maca-3.10.3",
+    "MACA_HOME": "/data/opt/maca-3.10.3",
+    "CUDA_HOME": "/data/opt/maca-3.10.3/tools/cu-bridge",
+    "LD_LIBRARY_PATH": "/data/opt/maca-3.10.3/lib:/data/opt/maca-3.10.3/ompi/lib:/data/opt/maca-3.10.3/ucx/lib:/data/opt/maca-3.10.3/tools/cu-bridge/lib:/opt/mxdriver/lib:",
+    "PATH": "/data/kernvane-env-e8e/bin:/data/opt/maca-3.10.3/mxgpu_llvm/bin:/data/opt/maca-3.10.3/ompi/bin:/data/opt/maca-3.10.3/ucx/bin:/data/opt/maca-3.10.3/tools/cu-bridge/bin:/data/opt/maca-3.10.3/tools/cu-bridge/tools:/opt/conda/bin:/opt/mxdriver/bin:/data/kernvane-env-e8e/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+  },
+  "mx_smi": "mx-smi  version: 2.3.4\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Tue Dec 29 14:08:06 2026\n\nAttached GPUs                                     : 1\n+---------------------------------------------------------------------------------+\n| MX-SMI 2.3.4                       Kernel Mode Driver Version: 3.100.1          |\n| MACA Version: 3.10.3.5             BIOS Version: 1.38.5.0                       |\n|------------------+-----------------+---------------------+----------------------|\n| Board       Name | GPU   Persist-M | Bus-id              | GPU-Util      sGPU-M |\n| Pwr:Usage/Cap    | Temp       Perf | Memory-Usage        | GPU-State            |\n|==================+=================+=====================+======================|\n| 0     MetaX C550 | 0           Off | 0000:3a:00.0        | 0%          Disabled |\n| 97W / 450W       | 40C          P0 | 860/65536 MiB       | Available            |\n+------------------+-----------------+---------------------+----------------------+\n\n+---------------------------------------------------------------------------------+\n| Process:                                                                        |\n|  GPU                    PID         Process Name                 GPU Memory     |\n|                                                                  Usage(MiB)     |\n|=================================================================================|\n|  no process found                                                               |\n+---------------------------------------------------------------------------------+\n\nEnd of Log",
+  "disk": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/loop22     196G  159G   28G  86% /data\nshm              16G  1.3M   16G   1% /dev/shm",
+  "host_mem": "total        used        free      shared  buff/cache   available\nMem:             256          25         230           0           0         230\nSwap:              0           0           0",
+  "kernvane_src_commit": "1c9191ce1e21883ab50cca2f956d778a9678f005",
+  "kernvane_src_status": "",
+  "env_prefix": "/data/kernvane-env-e8e",
+  "libs_loaded": [
+    "/data/opt/maca-3.10.3/lib/libmaca_mathlib_host.so",
+    "/data/opt/maca-3.10.3/lib/libmctlassEx.so",
+    "/data/opt/maca-3.10.3/lib/libmxc-runtime64.so.1.3.0",
+    "/data/opt/maca-3.10.3/lib/libmxkw.so.1.0.6",
+    "/data/opt/maca-3.10.3/lib/libmxvpu.so"
+  ],
+  "weights_integrity": {
+    "gate": {
+      "path": "/data/experiments/issue89_c550_moe_engineering/results/weights/layer0_full/gate_w8a8.pt",
+      "bytes": 268961717,
+      "sha256": "bd370b45f5b4b5a85f152146443b781deba63b35f92344136b82031acaa4a5c2",
+      "codes_shape": [
+        256,
+        512,
+        2048
+      ],
+      "codes_dtype": "torch.int8",
+      "scale_shape": [
+        256,
+        512
+      ],
+      "scale_dtype": "torch.float32",
+      "layer": 0,
+      "experts": 256,
+      "all_256": true
+    },
+    "up": {
+      "path": "/data/experiments/issue89_c550_moe_engineering/results/weights/layer0_full/up_w8a8.pt",
+      "bytes": 268961637,
+      "sha256": "ec06378fe815d963f913b11f30a588a72ddcfa7f3a012768f47f32582dc75c8c",
+      "codes_shape": [
+        256,
+        512,
+        2048
+      ],
+      "codes_dtype": "torch.int8",
+      "scale_shape": [
+        256,
+        512
+      ],
+      "scale_dtype": "torch.float32",
+      "layer": 0,
+      "experts": 256,
+      "all_256": true
+    },
+    "down": {
+      "path": "/data/experiments/issue89_c550_moe_engineering/results/weights/layer0_full/down_w8a8.pt",
+      "bytes": 270534581,
+      "sha256": "67cec0d3d7c00c093096fdfc31e343ece3b754b4a507d788ecc743fd59310673",
+      "codes_shape": [
+        256,
+        2048,
+        512
+      ],
+      "codes_dtype": "torch.int8",
+      "scale_shape": [
+        256,
+        2048
+      ],
+      "scale_dtype": "torch.float32",
+      "layer": 0,
+      "experts": 256,
+      "all_256": true
+    }
+  }
+}

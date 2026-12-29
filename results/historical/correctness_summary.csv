@@ -1,0 +1,5 @@
+test,M,W13_rel_l2_percent,Down_rel_l2_percent,cosine,finite,status,source
+official_MCTLASS_vs_E7_W8A8_full256_layer0,1,0.16493855809761346,0.1673756220850361,0.9999986290931702,True,PASS,e9a_core_mma_raw / smoke_core_raw actual
+official_MCTLASS_vs_E7_W8A8_full256_layer0,8,0.16670039370062503,0.16544154776649145,0.9999986886978149,True,PASS,e9a_core_mma_raw / smoke_core_raw actual
+official_MCTLASS_vs_E7_W8A8_full256_layer0,32,0.1663289326079566,0.16616836561619053,0.9999985098838806,True,PASS,e9a_core_mma_raw / smoke_core_raw actual
+official_MCTLASS_vs_E7_W8A8_full256_layer0,128,0.16597043095452696,0.16592000929289186,0.9999986290931702,True,PASS,e9a_core_mma_raw / smoke_core_raw actual

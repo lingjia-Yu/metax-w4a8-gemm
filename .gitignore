@@ -1,0 +1,56 @@
+# Build artifacts and compiled libraries
+build/
+*.so
+*.o
+*.a
+*.tmp
+*.so.*.tmp
+
+# Generated tiny fixture (not bundled)
+data/generated/
+
+# Raw GPU run outputs / local logs (curated historical results tracked intentionally)
+results/benchmark_*.csv
+results/gpu_correctness_*.csv
+logs/
+*.log
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Models / datasets / weights / activations (never commit)
+models/
+weights/
+activations/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.npz
+*.npy
+checkpoint*/
+datasets/
+
+# Secrets and machine-specific config
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*_askpass*
+kvssh.sh
+kv_new_ssh.sh
+*.secret
+secrets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
