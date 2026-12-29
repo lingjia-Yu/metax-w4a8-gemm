@@ -76,10 +76,10 @@ Do not label any of the above as GPU-passed until run on MetaX C550 and reviewed
 
 ## 4. CPU static checks performed (actual results)
 
-- Python syntax compile (`py_compile`) across all Python files: pending final run
-  recorded in final response / build manifest (should pass).
+- Python syntax compile (`py_compile`) across all 14 Python files: **PASS**
+  (`scripts/static_check.py`, run on both local staging and server copy).
 - Shell syntax (`bash -n`) for `build.sh`, `run_tests.sh`, `run_benchmark.sh`,
-  `environment/setup_env.sh`: validated.
+  `environment/setup_env.sh`: **PASS** (4/4 scripts).
 - CPU unit tests: `python3 -m unittest discover -s tests -p 'test_*.py' -v`
   → **16 tests PASS** (formats, packing, activation/weight quant, Fixed/Mixed decode,
   group-wise GEMM vs naive dequant, CPU flow; run with GPU hidden via local shell env).
